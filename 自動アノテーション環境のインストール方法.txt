@@ -1,0 +1,48 @@
+自動アノテーション環境インストール方法　　　　　　　　                        2026/08/05
+                                                        （株）礎デザインオートメーション
+
+
+１．概要
+
+  自動アノテーション環境のインストール方法について記述します。
+
+  現バージョンの自動アノテーション環境は、Google Colaboratoryで動作する環境です。
+  よって、Google Driveへインストールする必要があります。
+  現バージョンは、Google Driveからダウンロードしてインストールするようになります。
+
+２．実行環境のインストール
+
+  ①実行環境のダウンロード
+
+    次のリンクから「env_annotation_ver0.01.tgz」をダウンロードしてください。
+
+    https://drive.google.com/drive/folders/1xgEOs_XfVvRpDK90z5bjm-acuZLvMcDl?usp=sharing
+
+  ②実行環境の展開（解凍）
+
+    ①で、ダウンロードした「env_annotation_ver0.01.tgz」を展開してください。
+
+     $tar xvfz env_annotation_ver0.01.tgz
+
+  ③実行環境をGoogle Driveへのアップロード
+
+    ②で展開してできた「main_env_annotation」をディレクトリ毎、Google Driveへアップロードして
+    ください。
+    アップロードするGoogle Driveのディレクトリは任意です。
+
+
+  ④骨格点自動アノテーションモデルのインストール
+
+    FiftyOne_pose/run_Sapiens2_BBOX_Pose.ipynbシートで骨格点を自動アノテーションする場合、
+    Sapiens2のsapiens2_5b_pose.safetensorsモデルが必要です。
+    以下のサイトからをダウンロードして、③でアップロードした、
+    Google Driveの「./main_env_annotation/sapiens/sapiens2-main/」ディレクトリへ
+    アップロードしてください。
+
+    ※Hugging Faceの「sapiens2_5b_pose.safetensors」モデルダウンロードサイト
+        https://huggingface.co/facebook/sapiens2-pose-5b      
+      「sapiens2_5b_pose.safetensors」モデルは、約19.7GByteあるため、
+       ダウンロード及びアップロードに時間がかかります。
+
+
+以上

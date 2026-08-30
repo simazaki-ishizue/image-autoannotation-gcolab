@@ -1,0 +1,23 @@
+# 1. データセットのルートディレクトリ（絶対パスが最も安全）
+path: /content/sapiens/dataset 
+
+# 2. imagesフォルダへの相対パス（pathからの相対位置）
+train: train/images
+val: valid/images
+test: test/images   # 用意していない場合は省略可能
+
+# 3. Pose Estimation特有の設定
+# [キーポイントの数, 座標の次元]
+# COCOモデル（yolo11n-pose等）を継承する場合は 17個, 3次元(x, y, visibility)
+kpt_shape: [17, 3] 
+
+# 4. 左と右のキーポイントのインデックスを入れ替えたリスト
+# # # (例: 0=鼻, 1=左目, 2=右目 -> 反転後は 0, 2, 1 ...)
+flip_idx: [0, 2, 1, 4, 3, 6, 5, 8, 7, 10, 9, 12, 11, 14, 13, 16, 15]
+
+# 5. クラス数
+nc: 1
+
+# 6. クラス名（0番目をplayerとして定義）
+names:
+  0: person

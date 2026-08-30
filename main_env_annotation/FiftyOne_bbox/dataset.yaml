@@ -1,0 +1,7 @@
+names:
+- person
+nc: 1
+train: /content/dataset/train/images
+val: /content/dataset/valid/images
+
+test: /content/dataset/test/images               
